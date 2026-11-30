@@ -1,0 +1,1 @@
+@echo off\r\ncd /d "%~dp0"\r\npy -3 -m pip install --upgrade pip pyinstaller\r\npy -3 -m PyInstaller --noconfirm --clean --onefile --windowed --name UniversalGameScriptHub UniversalGameScriptHub.py\r\nif errorlevel 1 (echo Build failed. & pause & exit /b 1)\r\necho Build complete: dist\\UniversalGameScriptHub.exe\r\npause\r\n
